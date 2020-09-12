@@ -13,7 +13,7 @@ iisnode is a native IIS module that allows hosting of node.js applications in II
 * **Other IIS benefits**. Port sharing, security, URL rewriting, compression, caching, logging
 
 ## getting started
-Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
+Follow instructions in the [readme](https://github.com/jdarangor/iisnode/blob/master/README.md). 
 
 ## releases
 [[iisnode releases]]
@@ -22,5 +22,5 @@ Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/mas
 [[iisnode faq]]
 
 ## resources & documentation
-https://github.com/tjanczuk/iisnode/wiki  
+https://github.com/jdarangor/iisnode/wiki  
 http://tomasz.janczuk.org
